@@ -12,6 +12,7 @@ export default defineConfig({
         konenako: resolve(import.meta.dirname, 'konenako.html'),
         mittarit: resolve(import.meta.dirname, 'mittarit.html'),
         ohjelmistot: resolve(import.meta.dirname, 'ohjelmistot.html'),
+        resurssit: resolve(import.meta.dirname, 'resurssit.html'),
       },
     },
   },

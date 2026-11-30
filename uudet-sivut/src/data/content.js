@@ -206,6 +206,7 @@ export const subpages = [
   { id: 'konenako', label: 'Konenäkö', href: 'konenako.html' },
   { id: 'mittarit', label: 'Mittarit', href: 'mittarit.html' },
   { id: 'ohjelmistot', label: 'Ohjelmistot', href: 'ohjelmistot.html' },
+  { id: 'resurssit', label: 'Resurssit', href: 'resurssit.html' },
 ]
 
 // ---------- Mittarit-alasivu ----------
@@ -271,3 +272,62 @@ export const sawlineSteps = [
   { id: 'ohjelmointi', title: 'PLC- ja mittausjärjestelmien ohjelmoinnit' },
   { id: 'optimointi', title: 'Optimointi- ja raportointijärjestelmät' },
 ]
+
+// ---------- Resurssit-alasivu ----------
+// Tekstit ovat vanhan sivuston resurssit.html-sivulta.
+// Poikkeus: vanhalla sivulla luki "yli 40 vuoden kokemus", mutta
+// oikea luku on 30, sama kuin etusivun tunnusluvuissa.
+
+export const resourcesIntro =
+  'Exuplanilla on laaja yhteistyöverkosto, jonka avulla pystymme ' +
+  'toimittamaan suuriakin ohjelmistoja, konenäköä, mittauksia ja ' +
+  'automaatiota sisältäviä järjestelmiä.'
+
+// Osaamisalueet ovat samat neljä, jotka yllä oleva lause mainitsee.
+// href vie sille alasivulle, jolla alue on kuvattu tarkemmin.
+export const resourceAreas = [
+  {
+    id: 'ohjelmistot',
+    name: 'Ohjelmistot',
+    tag: 'Verkosto',
+    description:
+      'Mittaus- ja automaatio-ohjelmistot työasemasovelluksista logiikkaohjelmiin.',
+    href: 'ohjelmistot.html',
+  },
+  {
+    id: 'konenako',
+    name: 'Konenäkö',
+    tag: 'Verkosto',
+    description:
+      'Kameroihin ja kuva-analyysiin perustuvat tarkastus- ja mittausjärjestelmät.',
+    href: 'konenako.html',
+  },
+  {
+    id: 'mittaukset',
+    name: 'Mittaukset',
+    tag: 'Verkosto',
+    description:
+      'Tukki-, pelkka- ja sahatavaramittarit sekä muut teollisuuden mittalaitteet.',
+    href: 'mittarit.html',
+  },
+  {
+    id: 'automaatio',
+    name: 'Automaatio',
+    tag: 'Verkosto',
+    description:
+      'Sähkö- ja automaatiosuunnittelu, asennukset ja käyttöönotto tuotannossa.',
+  },
+]
+
+export const owner = {
+  name: 'Esa Kuvaja',
+  role: 'Yrittäjä, Exuplan',
+  text:
+    'Yrityksen omistajalla Esa Kuvajalla on yli 30 vuoden kokemus ' +
+    'erilaisten mittaus- ja automaatiojärjestelmien suunnittelusta ja ' +
+    'toteutuksista eri teollisuuden aloille ympäri maailmaa.',
+}
+
+export const resourcesNote =
+  'Verkoston ansiosta hankkeen laajuus ei ratkaise: toimitamme sekä ' +
+  'yksittäisiä laitteita että kokonaisia järjestelmiä.'

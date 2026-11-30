@@ -49,6 +49,24 @@
   font-size: 0.97rem;
 }
 
+/* Kortin "Lue lisää" -linkki. Samat tyylit kuin etusivun
+   palvelukorteissa, jotta linkki näyttää sivustolla samalta. */
+.card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1.1rem;
+  font-size: 0.93rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--accent);
+}
+
+.card__link:hover {
+  gap: 0.7rem;
+  color: #ff5a63;
+}
+
 /* ---------- Numeroitu lista ---------- */
 .scope {
   list-style: none;
@@ -165,8 +183,54 @@
   font-size: 0.95rem;
 }
 
+/* ---------- Henkilöesittely ---------- */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 3rem 0 0;
+  padding: 2rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.profile__photo {
+  flex: none;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+
+.profile__name {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.profile__role {
+  margin-top: 0.2rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.profile__text {
+  margin-top: 1rem;
+  color: var(--text-muted);
+}
+
 @media (max-width: 720px) {
   .figure__media {
     padding: 0.9rem;
+  }
+
+  .profile {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.4rem;
+    padding: 1.5rem;
   }
 }
