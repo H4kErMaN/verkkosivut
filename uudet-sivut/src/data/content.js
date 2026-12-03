@@ -200,13 +200,46 @@ export const visionScope = [
   },
 ]
 
-// Alasivut valikkoa varten. Uusi alasivu lisätään tähän ja
-// vite.config.js:n input-listaan.
-export const subpages = [
-  { id: 'konenako', label: 'Konenäkö', href: 'konenako.html' },
-  { id: 'mittarit', label: 'Mittarit', href: 'mittarit.html' },
-  { id: 'ohjelmistot', label: 'Ohjelmistot', href: 'ohjelmistot.html' },
-  { id: 'resurssit', label: 'Resurssit', href: 'resurssit.html' },
+// Valikko. Sivuja on sen verran, ettei yksi rivi enää riitä, joten
+// kohdat on ryhmitelty pudotusvalikoiksi.
+//
+// anchor: true tarkoittaa, että kohta on etusivun ankkuri. Header
+// lisää siihen etusivun polun, koska alasivulta ankkuri ei toimi
+// yksinään.
+//
+// Uusi sivu lisätään tähän ja vite.config.js:n input-listaan.
+// Vielä tekemättä: mittaussovellukset.html ja vaatimustenhallinta.html
+// (vanhalta sivustolta). Ne lisätään tähän vasta kun sivu on olemassa,
+// jottei valikosta pääse 404-sivulle.
+export const navGroups = [
+  {
+    id: 'tuotteet',
+    label: 'Tuotteet',
+    items: [
+      { id: 'konenako', label: 'Konenäkö', href: 'konenako.html' },
+      { id: 'mittarit', label: 'Mittarit', href: 'mittarit.html' },
+      { id: 'ohjelmistot', label: 'Ohjelmistot', href: 'ohjelmistot.html' },
+      { id: 'sawpro', label: 'SawPro', href: 'sawpro.html' },
+      { id: 'vera', label: 'VeRA', href: 'vera.html' },
+    ],
+  },
+  {
+    id: 'palvelut',
+    label: 'Palvelut',
+    items: [
+      { id: 'konsultointi', label: 'Konsultointi', href: 'konsultointi.html' },
+      { id: 'kaikki-palvelut', label: 'Kaikki palvelut', href: '#palvelut', anchor: true },
+    ],
+  },
+  {
+    id: 'yritys',
+    label: 'Yritys',
+    items: [
+      { id: 'resurssit', label: 'Resurssit', href: 'resurssit.html' },
+      { id: 'osaaminen', label: 'Osaaminen', href: '#osaaminen', anchor: true },
+      { id: 'yhteystiedot', label: 'Yhteystiedot', href: '#yhteystiedot', anchor: true },
+    ],
+  },
 ]
 
 // ---------- Mittarit-alasivu ----------
@@ -331,3 +364,121 @@ export const owner = {
 export const resourcesNote =
   'Verkoston ansiosta hankkeen laajuus ei ratkaise: toimitamme sekä ' +
   'yksittäisiä laitteita että kokonaisia järjestelmiä.'
+
+// ---------- SawPro-alasivu ----------
+// Tekstit ovat kaverin tekemästä SawPro-sovelluksesta sellaisenaan.
+
+export const sawproLead =
+  'Sahateollisuuden tuotannonhallintajärjestelmä — koko tuotantoketju ' +
+  'yhdessä selkeässä työkalussa.'
+
+export const sawproIntro =
+  'SawPro on sahateollisuuden tarpeisiin alusta loppuun suunniteltu ' +
+  'tuotannonhallintajärjestelmä, joka kattaa koko tuotantoketjun ' +
+  'asiakkaista sopimuksiin, varastosta laskutukseen ja edelleen ' +
+  'kattavaan raportointiin. Järjestelmä yhdistää sen, mikä yleensä ' +
+  'joutuu hajaantumaan useiden eri ohjelmien välille — yksi selkeä ' +
+  'työkalu, joka pitää koko sahan toiminnan hallinnassa.'
+
+export const sawproFeatures = [
+  'Asiakkuuksien hallinta',
+  'Sopimukset ja tilaukset',
+  'Varastonhallinta',
+  'Tuotannon seuranta',
+  'Laskutus',
+  'Kattava raportointi',
+]
+
+export const sawproBrowserText =
+  'Sovellus toimii selainpohjaisesti, joten käyttö onnistuu sekä ' +
+  'toimiston työasemilta että hallin tableteilta — ilman erillistä ' +
+  'asennusta. Päivitykset tulevat automaattisesti eikä IT-ylläpitoa ' +
+  'tarvita laitteiden osalta.'
+
+export const sawproBrowserBenefits = [
+  'Toimiston työasemat',
+  'Hallin tabletit',
+  'Ei asennusta',
+  'Automaattiset päivitykset',
+]
+
+// ---------- VeRA-alasivu ----------
+// Tekstit ovat kaverin tekemästä VeRa-sovelluksesta sellaisenaan.
+
+export const veraLead =
+  'Versioned Risk Assessment — versiokontrolloitu riskianalyysityökalu ' +
+  'funktionaalisen turvallisuuden ammattilaisille'
+
+export const veraIntro = [
+  'VeRA on riskianalyysien laadintatyökalu teollisuuden funktionaalisen ' +
+    'turvallisuuden ammattilaisille. Se korvaa Excel- ja Word-pohjaisen ' +
+    'työnkulun selainpohjaisella, versiokontrolloidulla järjestelmällä, ' +
+    'joka noudattaa SFS-EN ISO 12100 / 14121-2 -menetelmää.',
+  'VeRA riskianalyysi on elävä dokumentti: se päivittyy konstruktion ' +
+    'muuttuessa, laajenee uusilla riskeillä ja tarkentuu kerros ' +
+    'kerrokselta — ilman että versiot hukkuvat tai viittaukset katkeavat.',
+]
+
+export const veraProblems = [
+  'Versiot hukkuvat tiedostonimiviidakkoon',
+  'Viittaukset katkeavat dokumenttien välillä',
+  'Kahden suunnittelijan yhtäaikainen muokkaus on mahdotonta',
+  'Asiakkaalle toimitetut PDF:t alkavat poiketa toisistaan',
+  'Muutoshistoria on vaikea jäljittää',
+]
+
+export const veraParameters = [
+  { abbreviation: 'Se — Vakavuus', meaning: 'Severity' },
+  { abbreviation: 'Fr — Esiintymistiheys', meaning: 'Frequency' },
+  { abbreviation: 'Pr — Todennäköisyys', meaning: 'Probability' },
+  { abbreviation: 'Av — Vältettävyys', meaning: 'Avoidability' },
+]
+
+export const veraFeatures = [
+  'Automaattinen versionhallinta',
+  'Yhtäaikainen muokkaus',
+  'PDF-raportointi',
+  'Muutoshistoria ja auditointi',
+  'Selainpohjainen',
+  'ISO 12100 / 14121-2',
+]
+
+// ---------- Konsultointi-alasivu ----------
+// Tekstit ovat kaverin tekemästä Konsultointi-sovelluksesta sellaisenaan.
+
+export const consultingLead =
+  'Ulkopuolinen asiantuntemuksemme tuo lisäarvoa automaatioprojekteihisi'
+
+export const consultingIntro = [
+  'Oman alan tietotaidon lisäksi kannattaa usein käyttää ulkopuolista ' +
+    'asiantuntemusta, kun suunnitellaan tai toteutetaan automaatiota ' +
+    'sisältäviä projekteja. Näin projektiin tulee näkemystä oman ' +
+    'organisaation ulkopuolelta, jolloin lopputuloksesta tulee yleensä ' +
+    'toimivampi.',
+  'Exuplan voi olla mukana asiakkaan puolen asiantuntijana, kun ' +
+    'käynnistetään ostettua automaatiota sisältävää laitosta tai konetta. ' +
+    'Pystymme varmistumaan toimituksen ja saatavan dokumentaation ' +
+    'laadukkuudesta.',
+]
+
+export const consultingServices = [
+  'Tekninen tuki automaatiota sisältävien hankintojen suunnittelussa',
+  'Tarjouspyyntöjen ja teknisten vaatimusten laadinta',
+  'Toimittajan arviointi ja valinta',
+  'Käyttöönotto- ja hyväksymistestauksen tuki',
+  'Dokumentaation tarkistus ja laadunvarmistus',
+  'Koulutus ja osaamisen siirto',
+]
+
+export const consultingBenefitText =
+  'Konsultoinnin avulla voidaan varmistaa, että järjestelmä toimii ' +
+  'luotettavammin koko elinkaarensa ajan. Asiakkaan ei tarvitse yksin ' +
+  'kantaa vastuuta monimutkaisten automaatiojärjestelmien ' +
+  'vastaanottamisesta — Exuplan on tukenasi koko prosessin ajan.'
+
+export const consultingAreas = [
+  'Hankinnan tuki',
+  'Käyttöönotto',
+  'Laadunvarmistus',
+  'Dokumentaatiotarkistus',
+]
